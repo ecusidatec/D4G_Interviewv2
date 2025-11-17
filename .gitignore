@@ -1,0 +1,15 @@
+.venv/
+venv/
+.env/
+env/
+
+.solution/
+solution/
+
+.outputs/
+outputs/
+
+data/tarea1/creditcard.csv
+data/tarea1/*.csv
+
+*__pycache__/
