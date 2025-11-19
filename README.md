@@ -1,4 +1,4 @@
-# Prueba Técnica – Sr. Data Scientist
+# Prueba Técnica – Data Science & AI Solutions Engineer
 
 ¡Hola! 👋
 Gracias por participar en nuestro proceso de selección y felicidades por haber llegado a esta etapa.
