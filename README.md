@@ -3,7 +3,7 @@
 ¡Hola! 👋
 Gracias por participar en nuestro proceso de selección y felicidades por haber llegado a esta etapa.
 
-Esta prueba técnica tiene como objetivo evaluar no sólo tus habilidades técnicas, sino también tu criterio, capacidad de comunicación, estilo de mentoría y forma de estructurar el trabajo como Senior Data Scientist.
+Esta prueba técnica tiene como objetivo evaluar no sólo tus habilidades técnicas, sino también tu criterio, capacidad de comunicación, estilo de mentoría y forma de estructurar el trabajo como Data Science & AI Solutions Engineer.
 
 A continuación encontrarás la descripción completa de las tareas, así como los archivos y datos que incluimos como insumo para tu desarrollo.
 
